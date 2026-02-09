@@ -19,7 +19,7 @@ sns.set(style='whitegrid')
 
 # Step 2: Load Data
 try:
-    df = pd.read_excel('data_file.csv')
+    df = pd.read_csv('data_file.csv')
     print("Data loaded successfully!")
     print(df.head())
 except FileNotFoundError:
